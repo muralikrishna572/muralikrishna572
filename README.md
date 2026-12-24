@@ -1,4 +1,4 @@
-# Murali Krishna Tirunagari
+# Murali Krishna.
 
 **Site Reliability Engineering · Agentic AI Systems · Distributed Systems**
 
